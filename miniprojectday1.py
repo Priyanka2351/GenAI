@@ -11,3 +11,6 @@ hobby="painting"
 old =age*365
 fun_fact="i love to eat dosa"
 print (f"My name is : {name} My age is {age} and im {old} days old.  I live in {city} and my hobby is {hobby} And my fun fact is {fun_fact} .")
+a=65
+b='hii'
+print(a+b)
